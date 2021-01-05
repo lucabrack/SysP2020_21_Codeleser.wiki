@@ -1,3 +1,8 @@
+Die Bildverarbeitungssoftware steht in 3 Abwandlungen zur verfügung:
+* Preview
+* Capture
+* Com
+
 # Idee
 Grundsätzlich läuft das Programm in 3 Schritten ab:
 * Suchbereich einschränken (Region of Interest)
