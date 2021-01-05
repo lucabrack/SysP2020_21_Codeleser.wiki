@@ -41,7 +41,7 @@ Steckt das Micro-USB Kabel auf dem Raspi bei Port USB (nicht PWR IN) ein. Das Bo
 ![](https://miro.medium.com/max/1400/1*3c-LB7bViYj340J63R-nUA.jpeg)
 
 ### WLAN
-Das Raspi und euer PC müssen sich im gleichen Netzwerk befinden. Am besten geht dies wenn man mit dem Laptop, oder mit einem Smartphone einen WLAN-Hotspot einschaltet. Das Raspi muss man jedoch noch an diesem WLAN anmelden (also einmal über USB verbinden).
+Das Raspi und euer PC müssen sich im gleichen Netzwerk befinden. Am besten geht dies wenn man mit dem Laptop, oder mit einem Smartphone einen WLAN-Hotspot einschaltet. Das Raspi muss man jedoch noch an diesem WLAN anmelden (also einmal über USB verbinden). Es dürfen sich nicht mehr als ein Raspberry Pi im gleichen Netz befinden, da alle denselben Hostnamen haben.
 
 Die Verbindung kann bei beiden Varianten über den Command Prompt getestet werden mit dem Befehl:
 
