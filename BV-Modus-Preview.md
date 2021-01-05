@@ -1,6 +1,6 @@
 Kann auf dem Raspi gestartet werden mit der Desktopverknüpfung:
 
-`launch preview`
+`launch-preview`
 
 oder im Terminal mit:
 
