@@ -1,7 +1,7 @@
 Die Bildverarbeitungssoftware steht in 3 Abwandlungen zur verfügung:
 * [Preview](https://github.com/lucabrack/SysP2020_21_Codeleser/wiki/BV-Modus-Preview)
 * [Capture](https://github.com/lucabrack/SysP2020_21_Codeleser/wiki/BV-Modus-Capture)
-* Communication
+* [Communication](https://github.com/lucabrack/SysP2020_21_Codeleser/wiki/BV-Modus-Communication)
 
 # Idee
 Grundsätzlich läuft das Programm in 3 Schritten ab:
