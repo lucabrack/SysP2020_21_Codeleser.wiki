@@ -34,3 +34,31 @@ z.B.: Die Fläche jeder Kontur wird durch die Fläche des Suchbereichs geteilt. 
 Diese Eigenschaften werden für verschiedene Umhüllungen ebenfalls für jede Kontur berechnet.
 
 ### Approximation
+Die Kontur wird durch [https://de.wikipedia.org/wiki/Douglas-Peucker-Algorithmus](einen Algorithmus) approximiert. Während die gefundene Kontur aus einer Vielzahl von Punkten besteht, werden diese bei der Approximation auf die Ecken beschränkt. Dies kann benutzt werden um einfache Formen (wie Dreiecke, Vierecke, ...) zu unterscheiden.
+
+![approximation](https://user-images.githubusercontent.com/72540369/103648063-8ad91480-4f5c-11eb-818a-e5a19911434f.png)
+
+(Die approximiert mit einem fixen Wert, dieser reicht um den Stern richtig zu erkennen, ist aber zu grob für den Blitz. Bei einer zu feinen Einstellung werden zu viele Ecken erkannt)
+
+### Konvexe Hülle
+Bei der konvexen Hülle kann man sich vorstellen, dass ein Gummiband um die Kontur gelegt wird. Bildlich gesprochen werden "Einbuchtungen ausgefüllt".
+
+![hülle](https://user-images.githubusercontent.com/72540369/103648064-8ad91480-4f5c-11eb-8d01-cd352ee188da.png)
+
+### Kleinstes Rechteck
+Die Kontur wird mit dem kleinsten möglichen Rechteck umschlossen. Wichtig zu bemerken ist, dass das Rechteck gerade im Raum steht (parallel zu x- bzw. y-Achse).
+
+![rechteck](https://user-images.githubusercontent.com/72540369/103648065-8ad91480-4f5c-11eb-86ee-7d42db077865.png)
+
+### Kleinstes Rechteck rotiert
+Gleich wie oben, nur dass hier das Rechteck rotiert im Raum stehen kann.
+
+![rechteck_rotiert](https://user-images.githubusercontent.com/72540369/103648067-8ad91480-4f5c-11eb-95da-f368310a6bb6.png)
+
+### Kleinster Kreis
+Schliesslich wird der kleinste umschliessende Kreis gezeichnet.
+
+![kreis](https://user-images.githubusercontent.com/72540369/103648070-8b71ab00-4f5c-11eb-9bc0-4f4b062c3772.png)
+
+## Weitere Infos
+* [Contour Features](https://docs.opencv.org/3.4/dd/d49/tutorial_py_contour_features.html)
