@@ -30,3 +30,25 @@ Die Kommunikation kann ebenfalls über den PC vorgenommen werden. Dazu ein ['USB
 Der PC erkennt das Raspi als COM-Schnittstelle. Die Nummer des COM-Ports über den Gerätemanager herausfinden und PuTTY starten. Serial anwählen und mit der richtigen COM-Port Nummer können die Befehle nun eingegeben und mit 'Enter' gesendet werden.
 
 Hinweis: PuTTY zeigt die eingegebenen Befehle nicht an. Diese müssen also blind eingegeben werden.
+
+## SSH
+Wie oben bereits beschrieben können über UART nur die definierten Befehle gesendet werden. Um auf das Raspi und seine Desktop-Umgebung zugreifen zu können, muss eine SSH Verbindung hergestellt werden. Dazu müssen sich das Raspi und der PC im gleichen Netzwerk befinden. Zusätzlich muss der PC in der Lage sein, das Raspi in diesem Netzwerk zu finden. So unglaublich es tönt benötigen wir hierzu Apple-Software! Auf einem Windows PC muss nämlich der [Bonjour Print Service](https://support.apple.com/kb/DL999?locale=en_US) installiert sein.
+
+Für die eigentliche Verbindung gibt es dann 2 Möglichkeiten
+
+### Micro-USB (nur bei Raspi Zero möglich)
+Steckt das Micro-USB Kabel auf dem Raspi bei Port USB (nicht PWR IN) ein. Das Board muss nicht zusätzlich gespeist werden.
+![](https://miro.medium.com/max/1400/1*3c-LB7bViYj340J63R-nUA.jpeg)
+
+### WLAN
+Das Raspi und euer PC müssen sich im gleichen Netzwerk befinden. Am besten geht dies wenn man mit dem Laptop, oder mit einem Smartphone einen WLAN-Hotspot einschaltet. Das Raspi muss man jedoch noch an diesem WLAN anmelden (also einmal über USB verbinden).
+
+Die Verbindung kann bei beiden Varianten über den Command Prompt getestet werden mit dem Befehl:
+
+`ping raspi`
+
+oder
+
+`ping raspi.local`
+
+Wenn das funktioniert, kann man über einen ![VNC-Client](https://www.realvnc.com/en/connect/download/viewer/) auf das Raspi zugreifen.
