@@ -3,8 +3,9 @@ Kann auf dem Raspi gestartet werden mit der Desktopverknüpfung:
 `launch-preview`
 
 oder im Terminal mit:
-
-`bash /home/pi/Projekte/SysP2020_21_Codeleser/raspi/bash/launch-preview `
+```bash
+bash /home/pi/Projekte/SysP2020_21_Codeleser/raspi/bash/launch-preview
+```
 
 ## Preview-Fenster
 Es werden 2 Fenster geöffnet. Das eine ist das eigentliche Preview-Fenster:
