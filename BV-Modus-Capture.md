@@ -12,6 +12,7 @@ Im caputure-modus wird die gesamte Bildverarbeitung einmal durchlaufen. Ein Bild
 
 Die gespeicherten Bilder und erhaltenen Informationen findet ihr dann im Ordner:
 `/home/pi/Projekte/SysP2020_21_Codeleser/raspi/debug`
+
 Mehr dazu auf der Seite Debugging.
 
 Im Gegensatz zum Live-Preview geschieht das ganze mit voller Auflösung. Die Idee ist, dass das im Preview-Modus beobachtete Verhalten so validiert werden kann.
