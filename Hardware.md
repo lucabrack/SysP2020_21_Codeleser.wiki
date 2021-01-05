@@ -17,4 +17,6 @@ Das Raspberry kann über 2 verschiedene Arten gespiesen werden:
 (Beim Raspberry Zero sind beide Micro-USB Schnittstellen für die Einspeisung geeignet.)
 
 
-
+# Raspberry Pi Camera (V2.1)
+## Optik
+Das Raspberry Pi Camera Modul besitzt eine integrierte Optik. Fabrikneu besitzt diese einen fixen Fokus bei ca. 500 mm, was für Makroaufnahmen denkbar ungeeignet ist. Glücklicherweise kann die Linse weiter aus dem Gehäuse gedreht werden um das zu ändern ([Anleitung](https://www.raspberrypi.org/blog/macro-photography-with-the-camera-board/)). Das kann von Hand bewerkstelligt werden, oder mit einem passenden [Tool](https://www.thingiverse.com/thing:1941802).
