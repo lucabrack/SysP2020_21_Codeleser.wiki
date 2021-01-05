@@ -27,3 +27,21 @@ Das Preview-Fenster kann über Tastenschläge gesteuert werden (das Fenster muss
 | b  |box| Die gefundenen Konturen werden mit dem kleinsten umschliessenden Rechteck (rotiert) eingezeichnet.       |
 | k  |kreis| Die gefundenen Konturen werden mit dem kleinsten umschliessenden Kreis eingezeichnet.       |
 | n  |nichts| In den unteren Bildern wird nichts eingezeichnet.       |
+
+## Parameter-Fenster
+In diesem Fenster können verschiedene Parameter zum binarisieren des Bildes eingestellt werden. Die Änderungen sind live im Preview-Bild beobachtbar. Änderungen können mit Drücken der s-Taste auf der Tastatur gespeichert werden.
+
+![parameters](https://user-images.githubusercontent.com/72540369/103652533-895f1a80-4f63-11eb-905f-91e566e2e2e6.PNG)
+
+| Parameter        |  Funktion       | 
+| ------------- |------|-------------| 
+| blur_full  | Median-Filterkonstante für das Ausgangsbild. Bild wird mehr gefiltert bei höheren Werten. | 
+| block_full | Bestimmt die Menge der umliegenden Pixel für die Binarisierung des Ausgangbildes.  |
+| const_full | Bestimmt den Schwellwert für die Binarisierung des Ausgangbildes.      |
+| blur_roi   | Median-Filterkonstante für den Suchbereich. Bild wird mehr gefiltert bei höheren Werten. | 
+| block_roi  | Bestimmt die Menge der umliegenden Pixel für die Binarisierung des Suchbereiches.  |
+| const_roi  | Bestimmt den Schwellwert für die Binarisierung des Suchbereiches.      |
+
+
+## Weitere Informationen
+* [Binarisieren](https://scikit-image.org/docs/0.12.x/auto_examples/segmentation/plot_threshold_adaptive.html)
