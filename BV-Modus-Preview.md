@@ -34,7 +34,7 @@ In diesem Fenster können verschiedene Parameter zum binarisieren des Bildes ein
 ![parameters](https://user-images.githubusercontent.com/72540369/103652533-895f1a80-4f63-11eb-905f-91e566e2e2e6.PNG)
 
 | Parameter        |  Funktion       | 
-| ------------- |------|-------------| 
+| ------------- |-------------| 
 | blur_full  | Median-Filterkonstante für das Ausgangsbild. Bild wird mehr gefiltert bei höheren Werten. | 
 | block_full | Bestimmt die Menge der umliegenden Pixel für die Binarisierung des Ausgangbildes.  |
 | const_full | Bestimmt den Schwellwert für die Binarisierung des Ausgangbildes.      |
@@ -42,6 +42,10 @@ In diesem Fenster können verschiedene Parameter zum binarisieren des Bildes ein
 | block_roi  | Bestimmt die Menge der umliegenden Pixel für die Binarisierung des Suchbereiches.  |
 | const_roi  | Bestimmt den Schwellwert für die Binarisierung des Suchbereiches.      |
 
+Der Focus-Wert der unter den Parametern dargestellt wird, zeigt wie scharf der Suchbereich ist. Je höher dieser Wert ist, desto schärfer ist das Bild.
+
+**Vorsicht:** der Wert wird auch grösser, wenn das Bild an sich grösser ist.
 
 ## Weitere Informationen
+* [Median Filter](https://docs.opencv.org/master/d4/d13/tutorial_py_filtering.html)
 * [Binarisieren](https://scikit-image.org/docs/0.12.x/auto_examples/segmentation/plot_threshold_adaptive.html)
