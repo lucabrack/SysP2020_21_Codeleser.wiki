@@ -53,5 +53,7 @@ oder
 
 `ping raspi.local`
 
+### VNC
+
 Wenn das funktioniert, kann man über einen [VNC-Client](https://www.realvnc.com/en/connect/download/viewer/) auf das Raspi zugreifen.
 Auch bei der VNC Server-Adresse einfach `raspi` oder `raspi.local` eingeben.
