@@ -33,7 +33,7 @@ Hinweis: PuTTY zeigt die eingegebenen Befehle nicht an. Diese müssen also blind
 
 ![Raspi UART](https://www.tumfatig.net/20180701/access-raspberry-pi-3-uart-console-on-macos/rpi3-gpio/)
 
-# Remote Desktop
+# Remote Access über VNC
 1. Verbindet euer Raspberry Pi über HDMI mit einem Bildschirm, Maus und/oder Tastatur
 2. Mit Smartphone einen Hotspot einrichten (eduroam funktioniert nicht)
 3. Raspi einschalten und oben rechts WLAN einschalten bzw. euer WLAN-Netz auswählen
