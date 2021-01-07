@@ -1,6 +1,6 @@
 Es kann auf verschiedene Weisen mit dem Raspberry Pi kommuniziert werden. Hier sind die Anleitungen zu den von mir empfohlenen Möglichkeiten:
 
-## UART
+# UART
 Die wahrscheinlich wichtigste Kommunikationsschnittstelle stellt das [UART](https://de.wikipedia.org/wiki/Universal_Asynchronous_Receiver_Transmitter) dar. Über diese kommuniziert der Roboter mit dem Raspi.
 
 Hardware-Technisch befindet sich diese Schnittstelle auf folgenden GPIO-Pins:
@@ -33,27 +33,26 @@ Hinweis: PuTTY zeigt die eingegebenen Befehle nicht an. Diese müssen also blind
 
 ![Raspi UART](https://www.tumfatig.net/20180701/access-raspberry-pi-3-uart-console-on-macos/rpi3-gpio/)
 
-## SSH
-Wie oben bereits beschrieben können über UART nur die definierten Befehle gesendet werden. Um auf das Raspi und seine Desktop-Umgebung zugreifen zu können, muss eine SSH Verbindung hergestellt werden. Dazu müssen sich das Raspi und der PC im gleichen Netzwerk befinden. Zusätzlich muss der PC in der Lage sein, das Raspi in diesem Netzwerk zu finden. So unglaublich es klingt, benötigen wir hierzu Apple-Software! Auf einem Windows PC muss nämlich der [Bonjour Print Service](https://support.apple.com/kb/DL999?locale=en_US) installiert sein.
+# Remote Desktop
+1. Verbindet euer Raspberry Pi über HDMI mit einem Bildschirm, Maus und/oder Tastatur
+2. Mit Smartphone einen Hotspot einrichten (eduroam funktioniert nicht)
+3. Raspi einschalten und oben rechts WLAN einschalten bzw. euer WLAN-Netz auswählen
+4. Das VNC-Symbol neben dem Bluetooth-Symbol drücken
 
-Für die eigentliche Verbindung gibt es dann 2 Möglichkeiten
+![wlan](https://user-images.githubusercontent.com/72540369/103916925-5062a980-510d-11eb-923e-527f97bb5db8.PNG)
 
-### Micro-USB (nur bei Raspi Zero möglich)
-Steckt das Micro-USB Kabel auf dem Raspi bei Port USB (nicht PWR IN) ein. Das Board muss nicht zusätzlich gespeist werden.
-![](https://miro.medium.com/max/1400/1*3c-LB7bViYj340J63R-nUA.jpeg)
+5. Ein Fenster öffnet sich. Die IP-Adresse notieren
 
-### WLAN
-Das Raspi und euer PC müssen sich im gleichen Netzwerk befinden. Am besten geht dies wenn man mit dem Laptop, oder mit einem Smartphone einen WLAN-Hotspot einschaltet. Das Raspi muss man jedoch noch an diesem WLAN anmelden (also einmal über USB verbinden). Es dürfen sich nicht mehr als ein Raspberry Pi im gleichen Netz befinden, da alle denselben Hostnamen haben.
+![vnc_server](https://user-images.githubusercontent.com/72540369/103917060-7425ef80-510d-11eb-8273-6b0a1a1f9c69.PNG)
 
-Die Verbindung kann bei beiden Varianten über den Command Prompt getestet werden mit dem Befehl:
+5. VNC-Viewer [downloaden](https://www.realvnc.com/en/connect/download/viewer/) und installieren
+6. Laptop ebenfalls mit demselben WLAN wie Raspi verbinden
+7. VNC-Viewer öffnen und die IP-Adresse eingeben. Fortsetzen beim nächsten Fenster wählen
 
-`ping raspi`
+![vnc_viewer](https://user-images.githubusercontent.com/72540369/103917369-d121a580-510d-11eb-8bcd-6faa7706ecc4.PNG)
 
-oder
+8. Benutzername und Kennwort eingeben
 
-`ping raspi.local`
-
-### VNC
-
-Wenn das funktioniert, kann man über einen [VNC-Client](https://www.realvnc.com/en/connect/download/viewer/) auf das Raspi zugreifen.
-Auch bei der VNC Server-Adresse einfach `raspi` oder `raspi.local` eingeben.
+ ![vnc_signin](https://user-images.githubusercontent.com/72540369/103916190-6c198000-510c-11eb-82fa-24afeb9f9e5e.PNG)
+ 
+Solange mit dem gleichen Smartphone und dem gleichen Raspberry Pi die Verbindung hergestellt wird, sollte es klappen. Die IP-Adresse kann sich allerdings unter Umständen ändern. Falls das geschieht, müssen diese Schritte erneut ausgeführt werden.
