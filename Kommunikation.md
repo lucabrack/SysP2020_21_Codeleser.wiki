@@ -5,7 +5,6 @@ Die wahrscheinlich wichtigste Kommunikationsschnittstelle stellt das [UART](http
 
 Hardware-Technisch befindet sich diese Schnittstelle auf folgenden GPIO-Pins:
 ![UART Pins](https://www.electronicwings.com/public/images/user_images/images/Raspberry%20Pi/RaspberryPi_UART/Raspberry%20pi%203%20UART%20pins.png)
-![Raspi UART](https://www.tumfatig.net/20180701/access-raspberry-pi-3-uart-console-on-macos/rpi3-gpio/)
 
 Achtet darauf, dass auch eine GND-Verbindung realisiert wird!
 
@@ -31,6 +30,8 @@ Die Kommunikation kann ebenfalls über den PC vorgenommen werden. Dazu ein ['USB
 Der PC erkennt das Raspi als COM-Schnittstelle. Die Nummer des COM-Ports über den Gerätemanager herausfinden (Suche nach Silicon Labs CP210x) und PuTTY starten. Serial anwählen und mit der richtigen COM-Port Nummer können die Befehle nun eingegeben und mit 'Enter' gesendet werden.
 
 Hinweis: PuTTY zeigt die eingegebenen Befehle nicht an. Diese müssen also blind eingegeben werden.
+
+![Raspi UART](https://www.tumfatig.net/20180701/access-raspberry-pi-3-uart-console-on-macos/rpi3-gpio/)
 
 ## SSH
 Wie oben bereits beschrieben können über UART nur die definierten Befehle gesendet werden. Um auf das Raspi und seine Desktop-Umgebung zugreifen zu können, muss eine SSH Verbindung hergestellt werden. Dazu müssen sich das Raspi und der PC im gleichen Netzwerk befinden. Zusätzlich muss der PC in der Lage sein, das Raspi in diesem Netzwerk zu finden. So unglaublich es klingt, benötigen wir hierzu Apple-Software! Auf einem Windows PC muss nämlich der [Bonjour Print Service](https://support.apple.com/kb/DL999?locale=en_US) installiert sein.
