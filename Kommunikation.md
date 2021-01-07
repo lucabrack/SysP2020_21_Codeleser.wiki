@@ -5,6 +5,7 @@ Die wahrscheinlich wichtigste Kommunikationsschnittstelle stellt das [UART](http
 
 Hardware-Technisch befindet sich diese Schnittstelle auf folgenden GPIO-Pins:
 ![UART Pins](https://www.electronicwings.com/public/images/user_images/images/Raspberry%20Pi/RaspberryPi_UART/Raspberry%20pi%203%20UART%20pins.png)
+![Raspi UART](https://www.tumfatig.net/20180701/access-raspberry-pi-3-uart-console-on-macos/rpi3-gpio/)
 
 Achtet darauf, dass auch eine GND-Verbindung realisiert wird!
 
