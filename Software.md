@@ -9,6 +9,8 @@ Grundsätzlich läuft das Programm in 3 Schritten ab:
 * Konturen im ROI suchen
 * Eigenschaften der Konturen berechnen
 
+In welcher Form die Informationen vom Raspi ankommen und wie sie weiterverarbeitet werden können, ist auf der [Bild Infos](https://github.com/lucabrack/SysP2020_21_Codeleser/wiki/Bild-Infos) Seite beschrieben.
+
 ## Suchbereich einschränken
 Um den Suchbereich einzuschränken wird das Ausgangsbild binarisiert und die grösste Fläche gesucht.
 Es wird immer nur die grösste Fläche als Suchbereich verwendet, auch wenn mehrere Felder gefunden werden.
