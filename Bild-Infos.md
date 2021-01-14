@@ -92,5 +92,11 @@ Im 2D-Array entspricht der erste Index der Zeile/Kontur und der zweite der Spalt
 
 ### Skalierung der Werte
 
+Normalerweise werden alle Features (ausser Fokus und Anz. Punkte) in Pixeln gemessen. Somit sind die Ergebnisse stark abhängig von der Grösse/Auflösung des Bildes. Um die Werte robuster zu machen, werden sie skaliert.
+
+Alle Werte des Suchbereichs wurden durch die entsprechenden Werte des gesamten Bildes dividiert und alle Werte der Konturen durch die des Suchbereichs. Aus diesem Grund bewegen sich die Features meistens zwischen 0 und 1.
+
+Soll also z.B. das aufgenommene Bild validiert werden, so kann man überprüfen, ob die Position X und Y des ROI's ca. 0.5 entsprechen und die Fläche ca. 0.25. Das ROI befindet sich somit in der Mitte des Bildes und nimmt einen Viertel der Fläche des gesamten Bildes ein.
+
 
 
