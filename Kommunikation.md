@@ -11,7 +11,7 @@ Achtet darauf, dass auch eine GND-Verbindung realisiert wird!
 Folgende Parameter sind default-mässig eingestellt:
 |Parameter|Wert|
 |---------|---:|
-|Baudrate|9600|
+|Baudrate|115200|
 |Data bits| 8|
 |Stop bits|1|
 |Parity|None|
