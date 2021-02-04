@@ -10,3 +10,7 @@ Raspberry Pi Anmeldeinfos:
 * PW: **1234**
 * Host: **raspi**
 
+## Hilfe
+
+* Fehler und deren Behebung
+* FAQ
