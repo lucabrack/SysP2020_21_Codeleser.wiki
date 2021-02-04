@@ -12,5 +12,5 @@ Raspberry Pi Anmeldeinfos:
 
 ## Hilfe
 
-* Fehler und deren Behebung
+* [Fehler und deren Behebung](https://github.com/lucabrack/SysP2020_21_Codeleser/wiki/Fehlerbehebung)
 * FAQ
