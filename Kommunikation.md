@@ -21,7 +21,8 @@ Folgende Strings können als Befehle übertragen werden (alles kleingeschrieben)
 |Befehl|Beschreibung|
 |---------|---|
 |ping|Dient zur Überprüfung der Verbindung. Programm antwortet mit `pong`.|
-|shoot|Stösst die gesamte Bildverarbeitung an. Bild wird aufgenommen, ausgewertet und das Programm schickt die Bild-Informationen retour.|
+|shoot|Stösst die gesamte Bildverarbeitung an. Bild wird aufgenommen, ausgewertet und das Programm schickt die Bild-Informationen retour. In diesem Modus wird, um Zeit zu sparen, keine Bilder gespeichert.|
+|save|Macht genau dasselbe wie "shoot", allerdings werden die Bilder gespeichert.|
 |flash|Toggelt den GPIO 23 mit dem eine Beleuchtung gesteuert werden kann.|
 |exit|Beendet das Programm|
 |etwas anderes|Wird irgendetwas anderes als die definierten Befehle geschickt so passiert nichts und das Programm wartet auf die nächste Nachricht.|
