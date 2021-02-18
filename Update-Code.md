@@ -18,3 +18,6 @@ Ich werde euch mitteilen, wenn eine neue Version verfügbar ist. Um zu überprü
 Im Zweifelsfalle könnt ihr auch so den 'update-code' Desktop Link drücken. Dieser meldet euch, wenn ihr bereits auf dem neusten Stand seid.
 
 ![uptodate](https://user-images.githubusercontent.com/72540369/108376713-8b272980-7203-11eb-816b-96cf0f86bc39.PNG)
+
+### Code zurücksetzen
+Mit dem 'Update Code' könnt ihr auch alle Änderungen zurücksetzen, die ihr macht. Ihr könnt also das Programm nach euren Ideen ändern und im schlimmsten Falle wieder auf meinen Stand zurücksetzen.
