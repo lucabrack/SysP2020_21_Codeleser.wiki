@@ -5,7 +5,7 @@
 * [Info String Handling](https://github.com/lucabrack/SysP2020_21_Codeleser/wiki/Bild-Infos)
 
 ### Update Code
-[https://github.com/lucabrack/SysP2020_21_Codeleser/wiki/Update-Software](Link)
+[Link](https://github.com/lucabrack/SysP2020_21_Codeleser/wiki/Update-Software)
 
 ## Allgemeine Infos
 Raspberry Pi Anmeldeinfos:
