@@ -1,6 +1,6 @@
 # SysP2020_21_Codeleser Dokumentation
 
-### [Update Code](https://github.com/lucabrack/SysP2020_21_Codeleser/wiki/Update-Code)
+### [Update Code](https://github.com/lucabrack/SysP2020_21_Codeleser/wiki/Wie-kann-ich-auf-den-neusten-Code-updaten%3F)
 
 ## Allgemeine Infos
 Raspberry Pi Anmeldeinfos:
