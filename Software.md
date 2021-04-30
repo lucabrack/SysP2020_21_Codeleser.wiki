@@ -29,43 +29,27 @@ Durch ein weiteres binarisieren des Suchbereichs können die darin enthaltenen K
 
 ## Eigenschaften der Konturen berechnen
 Von allen oben gefundenen Konturen werden nun folgende Eigenschaften berechnet:
-* Schwerpunkt (x-/y-Koordinaten)
-* Fläche
-* Umfang
-* Anzahl Punkte
+* Form (Kreis, Quadrat, Dreieck, Kreuz)
+* X-Position
+* Y-Position
 
-Alle Eigenschaften (ausser Anzahl Punkte) werden mit dem Suchbereich normiert, um die Werte nicht abhängig der Grösse des Suchbereichs zu machen.
+Die X/Y-Positionen werden mit dem Suchbereich normiert, um die Werte nicht abhängig der Grösse des Suchbereichs zu machen. Die Werte befinden sich alle zwischen 0 und 255 was mit einem Byte codierbar ist. So läuft die serielle Kommunikation schneller ab, da mit jedem Senden ein Wert übertragen werden kann.
 
-z.B.: Die Fläche jeder Kontur wird durch die Fläche des Suchbereichs geteilt. Somit liegt das Ergebnis immer zwischen 0..1 (die Alternative wäre die Fläche in Anzahl Pixel zu übergeben)
+### Ist die Kontur ein Kreis?
+Um festzustellen, ob es sich bei der Kontur um einen Kreis handelt, wird die Fläche der Kontur mit der Fläche des kleinsten umschliessenden Kreis verglichen. Falls die beiden Flächen ungefähr gleich gross sind, handelt es sich bei der Kontur um einen Kreis.
 
-Diese Eigenschaften werden für verschiedene Umhüllungen ebenfalls für jede Kontur berechnet.
+![kreis](https://user-images.githubusercontent.com/72540369/103648070-8b71ab00-4f5c-11eb-9bc0-4f4b062c3772.png)
 
-### Approximation
-Die Kontur wird durch [https://de.wikipedia.org/wiki/Douglas-Peucker-Algorithmus](einen Algorithmus) approximiert. Während die gefundene Kontur aus einer Vielzahl von Punkten besteht, werden diese bei der Approximation auf die Ecken beschränkt. Dies kann benutzt werden um einfache Formen (wie Dreiecke, Vierecke, ...) zu unterscheiden.
-
-![approximation](https://user-images.githubusercontent.com/72540369/103648063-8ad91480-4f5c-11eb-818a-e5a19911434f.png)
-
-(Die approximiert mit einem fixen Wert, dieser reicht um den Stern richtig zu erkennen, ist aber zu grob für den Blitz. Bei einer zu feinen Einstellung werden zu viele Ecken erkannt)
-
-### Konvexe Hülle
-Bei der konvexen Hülle kann man sich vorstellen, dass ein Gummiband um die Kontur gelegt wird. Bildlich gesprochen werden "Einbuchtungen ausgefüllt".
-
-![hülle](https://user-images.githubusercontent.com/72540369/103648064-8ad91480-4f5c-11eb-8d01-cd352ee188da.png)
-
-### Kleinstes Rechteck
-Die Kontur wird mit dem kleinsten möglichen Rechteck umschlossen. Wichtig zu bemerken ist, dass das Rechteck gerade im Raum steht (parallel zu x- bzw. y-Achse).
-
-![rechteck](https://user-images.githubusercontent.com/72540369/103648065-8ad91480-4f5c-11eb-86ee-7d42db077865.png)
-
-### Kleinstes Rechteck rotiert
-Gleich wie oben, nur dass hier das Rechteck rotiert im Raum stehen kann.
+### Ist die Kontur ein Quadrat?
+Ähnlich wie beim Kreis wird die Kontur hier mit dem kleinsten umschliessenden Rechteck verglichen. Sind wiederum beide Flächen gleich, so handelt es sich um ein Quadrat.
 
 ![rechteck_rotiert](https://user-images.githubusercontent.com/72540369/103648067-8ad91480-4f5c-11eb-95da-f368310a6bb6.png)
 
-### Kleinster Kreis
-Schliesslich wird der kleinste umschliessende Kreis gezeichnet.
+### Ist die Kontur ein Dreieck oder ein Kreuz?
+Jetzt kann es sich bei der Kontur nur noch um ein Dreieck oder ein Kreuz handeln. Um diese zwei Formen zu unterscheiden, wird der Umfang der Kontur mit dem Umfang der konvexen Hülle verglichen. Beim Dreieck sind die beiden Umfänge identisch während sich die des Kreuzes unterscheiden.
 
-![kreis](https://user-images.githubusercontent.com/72540369/103648070-8b71ab00-4f5c-11eb-9bc0-4f4b062c3772.png)
+![hülle](https://user-images.githubusercontent.com/72540369/103648064-8ad91480-4f5c-11eb-8d01-cd352ee188da.png)
+
 
 ## Weitere Infos
 * [Contour Features](https://docs.opencv.org/3.4/dd/d49/tutorial_py_contour_features.html)
