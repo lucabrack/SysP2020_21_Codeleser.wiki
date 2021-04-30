@@ -6,7 +6,7 @@
 
 **Grund für Fehler:** Es wird versucht mehrere BV-Programme gleichzeitig laufen zu lassen.
 
-**Behebung:** Alle ungewollten BV-Programme schliessen und nur das starten, das auch benötigt wird. Evtl. Raspi neu starten. ACHTUNG: bei jedem Neustart wird automatisch das BV-Programm [communication](https://github.com/lucabrack/SysP2020_21_Codeleser/wiki/BV-Modus-Communication) gestartet. Dieses zuerst schliessen, wenn ein anderes gestartet werden will. 
+**Behebung:** Alle ungewollten BV-Programme schliessen und nur das starten, das auch benötigt wird. Evtl. Raspi neu starten. ACHTUNG: bei jedem Neustart wird automatisch das BV-Programm [communication](https://github.com/lucabrack/SysP2020_21_Codeleser/wiki/Welche-Programme-gibt-es-auf-dem-Raspi%3F) gestartet. Dieses zuerst schliessen, wenn ein anderes gestartet werden will. 
 
 
 
