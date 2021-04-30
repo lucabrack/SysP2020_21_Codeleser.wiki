@@ -43,9 +43,7 @@ Das Preview-Fenster kann über Tastenschläge gesteuert werden (das Fenster muss
 | ------------- |------|-------------| 
 | q  |quit| Beendet das Programm. **Wichtig:** das Programm kann nicht mit dem 'x'-Button am Fenster beendet werden. | 
 | c  |contours| Die gefundenen Konturen werden in den unteren Bildern eingezeichnet.      |
-| a  |approximation|   Die gefundenen Konturen werden mit der Approximation eingezeichnet.    |
 | h  |hülle| Die gefundenen Konturen werden mit der konvexen Hülle eingezeichnet.     |
-| r  |rechteck| Die gefundenen Konturen werden mit dem kleinsten umschliessenden Rechteck eingezeichnet.      |
 | b  |box| Die gefundenen Konturen werden mit dem kleinsten umschliessenden Rechteck (rotiert) eingezeichnet.       |
 | k  |kreis| Die gefundenen Konturen werden mit dem kleinsten umschliessenden Kreis eingezeichnet.       |
 | n  |nichts| In den unteren Bildern wird nichts eingezeichnet.       |
