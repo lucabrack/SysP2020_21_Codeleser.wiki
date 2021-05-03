@@ -1,4 +1,4 @@
-Um die Bedienung des Raspis zu vereinfachen, steht euch das [Kommunikations Tool](https://github.com/lucabrack/SysP2020_21_Codeleser/releases) zu Verfügung. Ladet die .exe-Datei herunter indem ihr 'verify_code.exe' anklickt. Euer Browser und Windows werden euch davor warnen, dass es sich um einen Virus handeln könnte. Ignoriert diese und wählt, wenn nötig, 'Weitere Informationen' und dann 'Trotzdem ausführen'.
+Um die Bedienung des Raspis zu vereinfachen, steht euch das [Kommunikations Tool](https://github.com/lucabrack/SysP2020_21_Codeleser/releases) zu Verfügung. Ladet die .exe-Datei herunter indem ihr 'comm_tool.exe' anklickt. Euer Browser und Windows werden euch davor warnen, dass es sich um einen Virus handeln könnte. Ignoriert diese und wählt, wenn nötig, 'Weitere Informationen' und dann 'Trotzdem ausführen'.
 
 ![trotzdem_ausfuhren](https://user-images.githubusercontent.com/72540369/116852609-ef4b6e00-abf4-11eb-8949-bc889f3edddd.png)
 
