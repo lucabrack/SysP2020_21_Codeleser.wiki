@@ -5,6 +5,7 @@ Grundsätzlich läuft das Programm in 3 Schritten ab:
 * Suchbereich einschränken (Region of Interest)
 * Konturen im ROI suchen
 * Eigenschaften der Konturen berechnen
+* Alle Informationen zu einem String zusammenfügen und verschicken
 
 In welcher Form die Informationen vom Raspi ankommen und wie sie weiterverarbeitet werden können, ist [hier](https://github.com/lucabrack/SysP2020_21_Codeleser/wiki/Wie-soll-mein-Java-Code-auf-roboterseite-aussehen%3F) beschrieben.
 
