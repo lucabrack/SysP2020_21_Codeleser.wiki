@@ -48,7 +48,7 @@ Das Preview-Fenster kann über Tastenschläge gesteuert werden (das Fenster muss
 | k  |kreis| Die gefundenen Konturen werden mit dem kleinsten umschliessenden Kreis eingezeichnet.       |
 | n  |nichts| In den unteren Bildern wird nichts eingezeichnet.       |
 
-Der Focus-Wert der unter den Parametern dargestellt wird, zeigt wie scharf der Suchbereich ist. Je höher dieser Wert ist, desto schärfer ist das Bild.
+Der Focus-Wert der im Parameter-Fenster dargestellt wird, zeigt wie scharf der Suchbereich ist. Je höher dieser Wert ist, desto schärfer ist das Bild.
 
 **Vorsicht:** der Wert wird auch grösser, wenn das Bild an sich grösser ist.
 
