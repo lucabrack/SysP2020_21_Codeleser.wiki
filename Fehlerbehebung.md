@@ -25,3 +25,18 @@ cd /home/pi/Projekte/SysP2020_21_Codeleser
 git reset --hard
 ```
 Danach könnt ihr das 'update-code' Script wieder normal benutzen. Mit dem neusten Stand des Codes (09. März) wurde dieses Problem.
+
+
+
+
+## error: PiCameraError: Camera is not enabled
+
+![error_enabled](https://user-images.githubusercontent.com/72540369/117818813-4098d480-b269-11eb-841a-983fe0780e45.png)
+
+**Tritt auf wenn:** Ein BV-Programm (capture, communication, preview) gestartet wird.
+
+**Grund für Fehler:** Das Raspi hat keine Verbindung zur Kamera. Die Kamera ist nicht richtig angeschlossen.
+
+**Behebung:** Flachbandkabel der Kamera überprüfen. Das ganze sollte aussehen wie im Bild unten:
+
+![anschluss_kamera](https://user-images.githubusercontent.com/72540369/117820019-6d99b700-b26a-11eb-950f-eea3bfbe0c73.jpg)
